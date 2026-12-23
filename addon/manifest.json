@@ -8,8 +8,8 @@
     },
     "applications": {
         "zotero": {
-            "strict_min_version": "9.0",
-            "strict_max_version": "10.1"
+            "strict_min_version": "9.99",
+            "strict_max_version": "11.1"
         }
     }
 }
