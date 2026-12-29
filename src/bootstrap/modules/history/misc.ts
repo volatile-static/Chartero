@@ -182,5 +182,5 @@ export function hideDeleteMenuForHistory({ target }: Event) {
         hasHis = Zotero.getActiveZoteroPane()
             .getSelectedItems()
             .some(item => addon.history.isMainItem(item) || addon.history.isHistoryNote(item));
-    menu.setAttribute('disabled', hasHis.toString());
+    if (hasHis) menu.setAttribute('disabled', 'true');
 }
